@@ -521,7 +521,7 @@ HTML, CSS, Python+Django, JavaScript
 
 * [Pip](https://pypi.org/project/pip/) - Tool for installing python packages.
 
-* [Jinja](https://jinja.palletsprojects.com/en/3.1.x/) - A templating engine.
+* [Jinja](https://jinja.palletsprojects.com/en/3.1.x/) : Django template language - for rendering HTML templates.
 
 * [Cloudinary](https://cloudinary.com/) for storing and serving static files.
 
